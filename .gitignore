@@ -1,0 +1,11 @@
+# environnement et caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# donnees et poids (trop lourds pour Git)
+data/*.csv
+models/*.pt
+
+# logs
+*.log
